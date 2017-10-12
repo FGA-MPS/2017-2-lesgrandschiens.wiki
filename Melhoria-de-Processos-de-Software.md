@@ -119,7 +119,7 @@ TODO
 
 TODO
 
-#### 3.4 Fase de Ação
+### 3.4 Fase de Ação
 
 TODO
 
@@ -165,7 +165,7 @@ TODO
 
 TODO
 
-#### 4.4 Fase de Ação
+### 4.4 Fase de Ação
 
 TODO
 
@@ -211,7 +211,7 @@ TODO
 
 TODO
 
-#### 5.4 Fase de Ação
+### 5.4 Fase de Ação
 
 TODO
 
