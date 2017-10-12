@@ -51,170 +51,241 @@
 
 ## 1 Introdução
 
-TODO
+> Definir Disciplina
+> Definir Entrega
+> Definir Orc'estra
 
 ### 1.1 Seleção de Processos
 
-TODO
+> Definir potenciais processos
+> Definir filtros
+> Definir seleção
 
 ### 1.2 Seleção do Modelo de Melhoria
 
-TODO
+> Definir potenciais modelos
+> Definir filtros
+> Definir seleção
 
 ### 1.3 Seleção do Modelo de Maturidade
 
-TODO
+> Definir potenciais modelos
+> Definir filtros
+> Definir seleção
 
 ## 2 Planejamento
 
-TODO
+> Definir referências para o planejamento
+> Definir planejamento
 
 ### 2.1 Equipe de Melhoria de Processos
 
-TODO
+|Nome|Processo|Github|
+|----|--------|------|
+|Anna Martins|Gerência de Projeto|[@annalari](https://github.com/annalari)|
+|Jonathan Moraes|Gerência de Requisitos|[@arkye](https://github.com/arkye)|
+|Laércio Júnior|Gerência de Projeto|[@laercios](https://github.com/laercios)|
+|Luan Guimarães|Gerência de Configuração|[@luanguimaraesla](https://github.com/luanguimaraesla)|
+|Ramon Sales|Gerência de Configuração|[@ramonsales](https://github.com/ramonsales)|
+|Vinícius Carvalho|Gerência de Projeto|[@vinisilvacar](https://github.com/vinisilvacar)|
+|Vinicius Pinheiro|Gerência de Projeto|[@VinyPinheiro](https://github.com/VinyPinheiro)|
 
 ### 2.2 _Stakeholders_ da Orc'estra
 
-TODO
+|Nome|Cargo|Processo|
+|----|-----|--------|
+|Cauê|Diretor|Gerência de Projeto|
+|Paulo Calado|Presidente|Gerência de Projeto, Gerência de Requisitos|
+|Marcelo Augusto|Gerente de Projeto|Gerência de Configuração, Gerência de Projeto|
 
 ### 2.3 _Roadmap_
 
-TODO
+|Mês|Dia|_Milestone_|
+|---|---|-----------|
+|Setembro|21|Fim da Fase de Iniciação|
+|Setembro|28|Fim da Fase de Diagnóstico|
+|Outubro|05|Fim da Fase de Estabelecimento|
+|Outubro|13|Entrega do Trabalho 1|
+|Novembro|09|Fim da Fase de Ação|
+|Novembro|16|Fim da Fase de Aprendizado|
+|Novembro|23|Entrega do Trabalho 2|
 
 ## 3 Processo: Gerência de Configuração
 
-TODO
+> Descrever Processo
+> Referenciar CMMI
 
 ### 3.1 Fase de Iniciação
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 3.1.1 Definição do Contexto
 
-TODO
+> Descrever contexto da Orc'estra
 
 ### 3.2 Fase de Diagnóstico
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 3.2.1 Definição do Estado Atual
 
-TODO
+> Processo AS-IS
+> Descrição do Processo
 
 #### 3.2.2 Definição do Estado Desejado
 
-TODO
+> Questionários e referências da Orc'estra sobre os desejos
 
 ### 3.3 Fase de Estabelecimento
 
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
+
 #### 3.3.1 Definição de Prioridades
 
-TODO
+> Necessidades
+> Problemas
+> FILIPINI
+> Problema Central
 
 #### 3.3.2 Desenvolvimento da Abordagem
 
-TODO
+> GQM / GQA
+> Outros
 
 #### 3.3.3 Planejamento de Ações
 
-TODO
+> Definição da Solução
+> Planejamento da Solução
 
 ### 3.4 Fase de Ação
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 3.4.1 Criação da Solução
 
-TODO
+> Processo TO-BE
+> Descrição do Processo
 
 ## 4 Processo: Gerência de Projeto
 
-TODO
+> Descrever Processo
+> Referenciar CMMI
 
 ### 4.1 Fase de Iniciação
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 4.1.1 Definição do Contexto
 
-TODO
+> Descrever contexto da Orc'estra
 
 ### 4.2 Fase de Diagnóstico
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 4.2.1 Definição do Estado Atual
 
-TODO
+> Processo AS-IS
+> Descrição do Processo
 
 #### 4.2.2 Definição do Estado Desejado
 
-TODO
+> Questionários e referências da Orc'estra sobre os desejos
 
 ### 4.3 Fase de Estabelecimento
 
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
+
 #### 4.3.1 Definição de Prioridades
 
-TODO
+> Necessidades
+> Problemas
+> FILIPINI
+> Problema Central
 
 #### 4.3.2 Desenvolvimento da Abordagem
 
-TODO
+> GQM / GQA
+> Outros
 
 #### 4.3.3 Planejamento de Ações
 
-TODO
+> Definição da Solução
+> Planejamento da Solução
 
 ### 4.4 Fase de Ação
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 4.4.1 Criação da Solução
 
-TODO
+> Processo TO-BE
+> Descrição do Processo
 
 ## 5 Processo: Gerência de Requisitos
 
-TODO
+> Descrever Processo
+> Referenciar CMMI
 
 ### 5.1 Fase de Iniciação
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 5.1.1 Definição do Contexto
 
-TODO
+> Descrever contexto da Orc'estra
 
 ### 5.2 Fase de Diagnóstico
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 5.2.1 Definição do Estado Atual
 
-TODO
+> Processo AS-IS
+> Descrição do Processo
 
 #### 5.2.2 Definição do Estado Desejado
 
-TODO
+> Questionários e referências da Orc'estra sobre os desejos
 
 ### 5.3 Fase de Estabelecimento
 
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
+
 #### 5.3.1 Definição de Prioridades
 
-TODO
+> Necessidades
+> Problemas
+> FILIPINI
+> Problema Central
 
 #### 5.3.2 Desenvolvimento da Abordagem
 
-TODO
+> GQM / GQA
+> Outros
 
 #### 5.3.3 Planejamento de Ações
 
-TODO
+> Definição da Solução
+> Planejamento da Solução
 
 ### 5.4 Fase de Ação
 
-TODO
+> Descrever fase IDEAL
+> Descrever período de realização e responsáveis
 
 #### 5.4.1 Criação da Solução
 
-TODO
+> Processo TO-BE
+> Descrição do Processo
