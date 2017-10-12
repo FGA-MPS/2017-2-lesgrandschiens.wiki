@@ -51,7 +51,7 @@
 
 ## 1 Introdução
 
-Este documento representa os resultados da primeira entrega da equipe _**Les Grands Chiens**_ para a disciplina de **Melhoria de Processo de _Software_** (MPS - 203891) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB), no contexto desenvolvimento pela docente Cristiane Soares Ramos durante o segundo semestre de 2017.
+Este documento representa os resultados da primeira entrega da equipe _**Les Grands Chiens**_ para a disciplina de **Melhoria de Processo de _Software_** (MPS - 203891) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB), no contexto desenvolvido pela docente Cristiane Soares Ramos durante o segundo semestre de 2017.
 
 Os resultados esperados são sumarizados como o planejamento de um programa de melhoria para a empresa júnior [Orc'estra](https://www.orcestra.com.br/) tendo como base um modelo de melhoria. Os resultados obtidos perpassam todo o planejamento de melhoria, até os primeiros passos de execução dos processos de **Gerência de Configuração**, **Gerência de Projeto** e **Gerência de Requisitos**.
 
