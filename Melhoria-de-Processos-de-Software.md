@@ -51,9 +51,15 @@
 
 ## 1 Introdução
 
-> Definir Disciplina
-> Definir Entrega
-> Definir Orc'estra
+Este documento representa os resultados da primeira entrega da equipe _**Les Grands Chiens**_ para a disciplina de **Melhoria de Processo de _Software_** (MPS - 203891) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB), no contexto desenvolvimento pela docente Cristiane Soares Ramos durante o segundo semestre de 2017.
+
+Os resultados esperados são sumarizados como o planejamento de um programa de melhoria para a empresa júnior [Orc'estra](https://www.orcestra.com.br/) tendo como base um modelo de melhoria. Os resultados obtidos perpassam todo o planejamento de melhoria, até os primeiros passos de execução dos processos de **Gerência de Configuração**, **Gerência de Projeto** e **Gerência de Requisitos**.
+
+Orc'estra é uma empresa júnior sediada na Faculdade UnB Gama, criada em abril de 2016 como uma reinvenção da antiga empresa júnior InSoft ([Orc'estra Gamificação, 2017](https://www.orcestra.com.br/a-orc-estra)). Os principais [serviços]() da Orc'estra incluem ([Orc'estra Gamificação, 2017 [2]](https://www.orcestra.com.br/servicos)):
+* **Consultoria**: Apoia a elaboração de uma gamificação previamente planejada pelo cliente;
+* **Treinamento**: Fornece treinamento de planejamento de gamificação em termos teóricos e práticos;
+* **Planejamento de Gamificação**: Desenvolve o planejamento de gamificação para o contexto do cliente;
+* **Desenvolvimento da Gamificação**: Implementa a gamificação previamente planejada no contexto do cliente.
 
 ### 1.1 Seleção de Processos
 
