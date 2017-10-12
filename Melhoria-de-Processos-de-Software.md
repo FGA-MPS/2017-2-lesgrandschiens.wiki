@@ -221,7 +221,22 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 #### 3.1.1 Definição do Contexto
 
-> Descrever contexto da Orc'estra
+Atualmente a empresa não conta com nenhum processo definido de Gerência de Configuração de _Software_. Apesar disso, utilizam diversas ferramentas e adotam empiricamente estratégias técnicas que fazem parte do conjunto de medidas que nos modelos modernos de desenvolvimento de software são essenciais.
+
+A empresa não mantém um controle da produtividade da equipe no desenvolvimento dos diferentes projetos em que trabalha, apesar de fornecer treinamento em diversas tecnologias como forma de mitigar possíveis gargalos na construção de suas soluções.
+
+O gerenciamento de mudanças é completamente manual, reativo e caótico. Esse modelo empírico começou a ser evidenciado nas empresas de TI após os anos 2000, mas ganhou força apenas em 2009 quando John Allspaw e Paul Hammond apresentaram o trabalho **10+ Deploys Per Day** na conferência _Velocity_ da O'Reilly, dando vida ao termo **DevOps**. No cerne deste termo que evidencia a importância do desenvolvimento e das operações que constituem o ambiente de criação de _software_ está a nova essência que instituições de tecnologia da informação devem adotar como base de sua cultura de desenvolvimento: uma estrutura dinâmica, automatizada, pró-ativa, evolutiva e contínua.
+
+Entretanto, no contexto da Orc'estra, não existe um mecanismo automatizado ou sequer um processo que facilite o reporte de erros e falhas nos dois sistemas em produção que a empresa mantém. Da mesma forma, não se verifica esse mecanismo para _softwares_ em homologação.
+
+Existe ainda uma dificuldade em lidar com a cultura de desenvolvimento ágil e toda a infraestrutura de ferramentas que são necessárias para fazer a contrução e a manutenção dos _softwares_ acontecerem adequadamente. Um exemplo pode ser visto no desenvolvimento da aplicação Java Android que está sendo realizado no presente momento: Inicialmente as histórias de usuário, em formatos de _issues_, eram distribuídas em uma ferramenta de _kanban_ para GitHub chamada ZenHub. Em pouco tempo, com a demanda de novas funcionalidades, esse modelo foi
+esquecido como consequência da reatividade.
+
+A empresa não mantém versões de desenvolvimento acessíveis, isso quer dizer que em um mundo cada vez mais digitalmente ativo, ela mantém uma versão tradicional de homologação de novas _features_ e mudanças: reuniões presenciais e troca de emails.
+
+Técnicas automatizadas avançadas de integração e disponibilização contínua estão longe de serem implementas, apesar do relato da diretoria de diversos erros cometidos principalmente por membros inexperientes nos atuais projetos.
+
+Claramente há uma deficiência muito grande no que diz respeito a Gerência de Configuração de _Software_. Os projetos que inicialmente contam com um determinado nível de desenvoltura para extrair os requisitos e construir uma matriz de rastreabilidade, se tornam, em um segundo momento de desenvolvimento, uma grande bola de neve de engenharia experimental e reativa. Decisões arquiteturais prematuras, escolhas incorretas de tecnologias, atrasos nas entregas, e outras fontes de insucesso de um empreendimento são sintomas da inexistência de um sistema eficiente para lidar com o desenvolvimento e as operações.
 
 ### 3.2 Fase de Diagnóstico
 
