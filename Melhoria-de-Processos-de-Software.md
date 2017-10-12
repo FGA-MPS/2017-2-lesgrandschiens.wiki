@@ -63,26 +63,69 @@ Orc'estra é uma empresa júnior sediada na Faculdade UnB Gama, criada em abril 
 
 ### 1.1 Seleção de Processos
 
-> Definir potenciais processos
-> Definir filtros
-> Definir seleção
+De acordo com a elicitação realizada pela equipe com a Orc'estra, a empresa júnior possui 5 principais segmentos:
+1. **Projetos**: Segmento responsável pelo planejamento e execução de projetos de gamificação;
+1. **_Marketing_**: Segmento responsável pela divulgação da empresa e aquisição de clientes;
+1. **Gestão de Pessoas**: Segmento responsável pela administração de recursos humanos da empresa;
+1. **Negócios/Fianças**: Responsável pelo controle financeiro e de contratos da empresa;
+1. **Presidência**: Responsável pelo gerenciamento geral da empresa e na tomada de decisões.
+
+Destes cinco, apenas o segmento **Projetos** possui atividades e processos que tangenciam o desenvolvimento de produtos de _software_ e/ou princípios da Engenharia de _Software_.
+
+Para o contexto da disciplina, foi estabelecido, em comum acordo com a Orc'estra, 5 processos de Engenharia de _Software_ da empresa para análise e melhoria:
+1. **Gerência de Configuração**: Processo que objetiva identificar e controlar a integridade de produtos de trabalho ([Pág. 117, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf));
+1. **Gerência de Projeto**: Processo responsável pelo planejamento, monitoramento e controle de projetos ([Pág. 55, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf));
+1. **Gerência de Requisitos**: Processo que gerencia os requisitos dos produtos do projeto e identifica inconsistências entre esses requisitos e os planos e produtos de trabalho do projeto ([Pág. 411, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf));
+1. **Medição e Análise**: Processo responsável pelo fornecimento de subsídios para desenvolver e manter uma capacidade de medição com o objetivo de dar suporte às necessidades de informação para gestão ([Pág. 181, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf));
+1. **Treinamento Organizacional**: Processo que fornece subsídios para desenvolver as habilidades e o conhecimento das pessoas para que elas possam desempenhar seus papéis de forma eficiente e eficaz ([Pág. 277, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf)).
+
+Com o objetivo de executar um projeto que entregue valor em termos práticos para a Orc'estra, foi firmado entre as partes interessadas do projeto a decisão de mapear até a fase de Estabelecimento três processos, sendo ao menos um executado plenamente até o término da fase de Aprendizado.
+
+Para tanto, se fez necessário filtrar 3 processos dos 5 definidos e eleger o processo de maior interesse da empresa para a realização completa do ciclo IDEAL. Os processos foram selecionados de acordo com as seguintes características:
+* **Maturidade atual definido pelos _Stakeholders_**: O quanto, do ponto de vista da Orc'estra, o processo está suficientemente maduro. Possui como escala:
+	* **Não executado** (Valor 3): Não há maturidade pois não é definido nem executado o processo;
+	* **Ad-hoc** (Valor 2): Maturidade baixa, o processo é executado sem nenhum controle ou definição;
+	* **Definido, mas não aplicado** (Valor 1): Maturidade baixa, há um processo definido mas não é realizado conforme se espera;
+	* **Definido e aplicado** (Valor 0): Maturidade adequada, há um processo definido e o mesmo é aplicado conforme se espera.
+* **Grau de necessidade definido pelos _Stakeholders_**: O quanto, do ponto de vista da Orc'estra, a melhoria do processo é necessário. Possui como escala:
+	* **Baixa** (Valor 1): Melhorar o processo agrega pouco valor;
+	* **Média** (Valor 2): Melhorar o processo agrega valor interno;
+	* **Alta** (Valor 3): Melhorar o processo agrega valor interno e externo.
+* **Grau de afinidade com o processo definido pela Equipe**: O quanto a equipe se identifica como capacitada para projetar e executar melhoria no processo. Possui como escala:
+	* **Baixa** (Valor 1): A equipe não identifica como capacitada para projetar a melhoria;
+	* **Média** (Valor 2): A equipe identifica como capacitada para projetar, mas incapacitada para executar o projeto de melhoria;
+	* **Alta** (Valor 3): A equipe identifica como capacitada para projetar e executar o projeto de melhoria.
+
+O resultado do filtro, conforme descrito abaixo, define a Gerência de Configuração como o processo que será executado um ciclo IDEAL. Além disso, Gerência de Projeto e Gerência de Requisitos foram escolhidos para o mapeamento até a fase de estabelecimento.
+
+|Processo|Maturidade|Necessidade|Afinidade|Total|
+|--------|----------|-----------|---------|-----|
+|**Gerência de Configuração**|3|2|3|**8**|
+|**Gerência de Projeto**|1|3|3|**7**|
+|**Gerência de Requisitos**|2|2|3|**7**|
+|Medição e Análise|3|1|2|**6**|
+|Treinamento Organizacional|2|1|1|**4**|
 
 ### 1.2 Seleção do Modelo de Melhoria
 
-> Definir potenciais modelos
-> Definir filtros
-> Definir seleção
+Três principais modelos de melhoria foram definidos pela docente como opções para uso no projeto. São eles:
+* **DMAIC**: Método de solução de problemas do _Six_ Sigma. Perpassa as fases de Definir (_Define_), Medir (_Measure_), Análise (_Analyze_), Melhoria (_Improve_) e Controle (_Control_) ([Pág. 20, Duarte. D, 2011](http://www.ufjf.br/ep/files/2014/07/2011_3_Douglas.pdf));
+* **IDEAL**: Modelo que provê iterações contínuas de atividades para alcançar melhorias. Perpassa as fases de Iniciação (_Initiating_), Diagnóstico (_Diagnosing_), Estabelecimento (_Establishing_), Ação (_Acting_) e Aprendizado (_Leveraging_) ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf));
+* **QIP**: Acrônimo para _Quality Improvement Plan_, é definido como um conjunto de documentos formais de alinhamento de compromentimento de qualidade. ([Pág. 4, Ontario, 2014](http://www.hqontario.ca/portals/0/Documents/qi/qip-guidance-document-en.pdf)).
+
+A seleção do modelo IDEAL foi realizado através de voto aberto com toda a equipe de MPS. O principal fator da escolha foi a afinidade geral da equipe com o modelo, em contraposição ao desconhecimento dos dois outros planos.
 
 ### 1.3 Seleção do Modelo de Maturidade
 
-> Definir potenciais modelos
-> Definir filtros
-> Definir seleção
+A seleção do CMMI como modelo de maturidade foi realizado através de consenso, devido ao foco da disciplina neste modelo. Aulas e apresentações foram ministradas acerca do CMMI, além de parte dos requisitos do trabalho consiste em aplicar técnicas de avaliação associadas diretamente ao modelo.
 
 ## 2 Planejamento
 
-> Definir referências para o planejamento
-> Definir planejamento
+O projeto possui como planejamento ciclos de trabalho que objetivam conquistar os _milestones_ em tempo hábil. Segue um modelo simplificado do [Scrum](https://www.scrumalliance.org/why-scrum), consistindo nas seguintes atividades:
+* **Definição/Manutenção do _backlog_ do projeto**: Realizada no início do projeto e após a conquista de um _milestone_, tem por objetivo elicitar e controlar requisitos do projeto. É realizada por toda a equipe;
+* **Planejamento da _sprint_**: Realizada a cada 2 semanas, tem por objetivo planejar o trabalho que será realizada em 2 semanas. É realizada por toda a equipe;
+* **Execução da _sprint_**: Realizada ao longo de 2 semanas, a equipe executa o planejamento realizado;
+* **Revisão da _sprint_**: Realizada ao término de cada _sprint_, a equipe identifica falhas e acertos durante a execução.
 
 ### 2.1 Equipe de Melhoria de Processos
 
