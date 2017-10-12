@@ -161,13 +161,63 @@ O projeto possui como planejamento ciclos de trabalho que objetivam conquistar o
 
 ## 3 Processo: Gerência de Configuração
 
-> Descrever Processo
-> Referenciar CMMI
+Processo que fornece subsídios para estabelecer e manter a integridade dos produtos de trabalho ([Pág. 117, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf)). Envolve:
+* Identificação da configuração de produtos de trabalho selecionados que compõem os _baselines_ em determinados instantes;
+* Controle de mudanças nos itens de configuração;
+* _Build_ de produtos de trabalho a partir do sistema de gestão de configuração ou fornecimento de especificações para fazê-lo;
+* Manutenção da integridade dos _baselines_;
+* Disponbilização do _status_ e dos dados atuais de configuração para desenvolvedores, usuários finais e clientes.
+
+Possui como metas e práticas específicas ([Pág. 119, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf)):
+* **SG 1** Estabelecer _baselines_:
+	* **SP 1.1** Identificar itens de configuração;
+	* **SP 1.2** Estabelecer um sistema de gestão de configuração;
+	* **SP 1.3** Criar ou liberar _baselines_.
+* **SG 2** Acompanhar e controlar mudanças:
+	* **SP 2.1** Acompanhar solicitações de mudança;
+	* **SP 2.2** Controlar itens de configuração.
+* **SG 3** Estabelecer integridade:
+ 	* **SP 3.1** Estabelecer registros de gestão de configuração;
+	* **SP 3.2** Executar auditorias de configuração.
+
+Possui como práticas genéricas para cada nível CMMI ([Pág. 128, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf)):
+
+* **GG 1** Satisfazer metas específicas:
+	* **GP 1.1** Executar práticas específicas.
+* **GG 2** Institucionalizar um processo gerenciado:
+	* **GP 2.1** Estabelecer uma política organizacional;
+	* **GP 2.2** Planejar o processo;
+	* **GP 2.3** Fornecer recursos;
+	* **GP 2.4** Atribuir responsabilidades;
+	* **GP 2.5** Treinar pessoas;
+	* **GP 2.6** Gerenciar configurações;
+	* **GP 2.7** Identificar e envolver as partes interessadas relevantes;
+	* **GP 2.8** Monitorar e controlar o processo;
+	* **GP 2.9** Avaliar objetivamente a aderência;
+	* **GP 2.10** Revisar _status_ com a gerência de nível superior.
+* **GG 3** Institucionalizar um processo definido:
+	* **GP 3.1** Estabelecer um processo definido;
+	* **GP 3.2** Coletar informações para melhoria.
+* **GG 4** Institucionalizar um processo gerenciado quantitativamente:
+	* **GP 4.1** Estabelecer objetivos quantitativos para o processo;
+	* **GP 4.2** Estabilizar o desempenho de subprocessos.
+* **GG 5** Institucionalizar um processo em otimização:
+	* **GP 5.1** Assegurar melhoria contínua de processo;
+	* **GP 5.2** Corrigir as causas-raíz dos problemas.
 
 ### 3.1 Fase de Iniciação
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Passo inicial do modelo IDEAL, na qual são definidos o contexto do processo, a estrutura para a melhoria, os papéis e suas respectivas responsabilidades ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
+
+A estrutura para a melhoria é inicialmente teórica. Portanto, tal atividade é omitida no contexto deste projeto.
+
+Os papéis, responsabilidades e atores são definidos a seguir:
+
+|Papel|Responsabilidade|Atores|
+|-----|-----------------|------|
+|Gerente de Melhoria|Administrar o projeto de melhoria|Luan Guimarães|
+|Agente de Melhoria|Executar o projeto de melhoria|Luan Guimarães, Ramon Sales|
+|Ponte de Melhoria|_Stakeholder_ responsável por facilitar a definição/aplicação do processo em melhoria|Marcelo Augusto|
 
 #### 3.1.1 Definição do Contexto
 
@@ -226,8 +276,17 @@ O projeto possui como planejamento ciclos de trabalho que objetivam conquistar o
 
 ### 4.1 Fase de Iniciação
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Passo inicial do modelo IDEAL, na qual são definidos o contexto do processo, a estrutura para a melhoria, os papéis e suas respectivas responsabilidades ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
+
+A estrutura para a melhoria é inicialmente teórica. Portanto, tal atividade é omitida no contexto deste projeto.
+
+Os papéis, responsabilidades e atores são definidos a seguir:
+
+|Papel|Responsabilidade|Atores|
+|-----|-----------------|------|
+|Gerente de Melhoria|Administrar o projeto de melhoria|Laércio Júnior|
+|Agente de Melhoria|Executar o projeto de melhoria|Anna Martins, Laércio Júnior, Vinícius Carvalho, Vinicius Pinheiro|
+|Ponte de Melhoria|_Stakeholder_ responsável por facilitar a definição/aplicação do processo em melhoria|Cauê, Paulo Calado|
 
 #### 4.1.1 Definição do Contexto
 
@@ -286,8 +345,17 @@ O projeto possui como planejamento ciclos de trabalho que objetivam conquistar o
 
 ### 5.1 Fase de Iniciação
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Passo inicial do modelo IDEAL, na qual são definidos o contexto do processo, a estrutura para a melhoria, os papéis e suas respectivas responsabilidades ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
+
+A estrutura para a melhoria é inicialmente teórica. Portanto, tal atividade é omitida no contexto deste projeto.
+
+Os papéis, responsabilidades e atores são definidos a seguir:
+
+|Papel|Responsabilidade|Atores|
+|-----|-----------------|------|
+|Gerente de Melhoria|Administrar o projeto de melhoria|Jonathan Moraes|
+|Agente de Melhoria|Executar o projeto de melhoria|Jonathan Moraes|
+|Ponte de Melhoria|_Stakeholder_ responsável por facilitar a definição/aplicação do processo em melhoria|Paulo Calado|
 
 #### 5.1.1 Definição do Contexto
 
