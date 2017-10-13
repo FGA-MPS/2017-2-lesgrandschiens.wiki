@@ -327,7 +327,31 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 #### 3.4.1 Criação da Solução
 
 > Processo TO-BE
-> Descrição do Processo
+
+Primeiramente serão listadas as ferramentas que serão utilizadas para fomentar a adoção de práticas de _DevOps_ (desenvolvimento e operações). Isto é, tendo em vista a necessidade de se automatizar os procedimentos burocráticos manuais, devemos incorporar o perfil do desenvolvedor moderno - pró-ativo, evolutivo e contínuo - na mecanização do gerenciamento da infraestrutura de desenvolvimento, historicamente reativa e caótica.
+
+Ferramentas:
+1. **Git Flow**: Mecanismo de desenvolvimento baseado em uma abstração das _branches_ do Git. Fornece uma interface amigável e padronizada para a contribuição coletiva a projetos Git. Facilita a integração da equipe e a organização das linhas de trabalho;
+1. **Digital Ocean**: Ferramenta mundialmente conhecida de IaaS. Fornecerá as máquinas virtuais, necessárias para a disponibilização de todos os serviços envolvidos, incluindo os ambientes de desenvolvimento e homologação;
+1. **Docker**: Ferramenta para criação de ambientes isolados para aplicações utilizando a lógica de compartilhamento de recursos de uma máquina _host_ por _containers_;
+1. **GitLab CI/CD**: Serviço oferecido pelo GitLab para automatização da integração contínua e disponibilização contínua. Esse serviço será integrado com o Rancher para criar um fluxo contínuo de atualizações através da lógica do Git Flow;
+1. **Rancher**: Infraestrutura com ótima experiência de usuário para gerenciamento de _containers_ Docker em larga escala. Fornece uma API que será usada pelo Gitlab CD para atualizar os _containers_ assim que as respectivas _branches_ de homologação e desenvolvimento forem atualizadas;
+
+O fluxo de desenvolvimento se inicia com a criação de um novo projeto no GitLab. Esse projeto deve conter três _branches_ principais, a `master` para as versões de homologação, a `develop` para as versões de desenvolvimento e a `stable` para as _releases_ estáveis.
+
+Para cada nova funcionalidade, o desenvolvedor deverá assinar uma _issue_ que será a descrição da história de usuário a ser feita e em seguida criar uma nova _branch_. Esta deverá seguir o padrão de nome `issue_<numero-da-issue>_<breve-nome>`.
+
+Assim que a funcionalidade estiver pronta em sua _branch_, o deselvolvedor abrirá um _Merge Request_ (MR) para a _branch_ _develop_. Esse MR deverá ser analisado por outro membro da equipe e então integrado caso esteja de acordo com a história de usuário relacionada. Deve-se analisar principalmente se os testes para esse novo código foram criados.
+
+Após a integração com a _branch_ _develop_, o Gitlab CI irá automaticamente executar três trabalhos. O primeiro será testar a aplicação para evitar que erros passem despercebidos. O segundo criará um ambiente isolado com a aplicação já instalada utilizando o Docker. O terceiro enviará uma mensagem para o Rancher, ferramenta de gerenciamento de _containers_, para que este saiba que existe uma nova versão do desenvolvimento desse determinado sistema e que ele deve atualizar.
+
+Nesse ponto, o Rancher assume o controle e atualiza automaticamente os serviços em desenvolvimento solicitados. Agora, por exemplo, o site de desenvolvimento da aplicação será atualizado com a nova versão e poderá ser imediatamente acessado (Ex.: `dev.sistema.orcestra.com.br`).
+
+Os desenvolvedores então analizam o ambiente de desenvolvimento para averiguar se tudo está de acordo com o esperado ou se modificações devem ser feitas. No primeiro caso, abre-se um novo MR da _branch_ `develop` para a `master`, esse pode ser aceito pelo próprio autor. A versão de homologação agora é automaticamente atualizada no Rancher e pode ser acessada pelo cliente para homologação (Ex.: `homologa.sistema.orcestra.com.br`).
+
+O cliente então avalia se aquela funcionalidade está de acordo com os requisitos solicitados e realiza um reporte para a equipe de desenvolvimento em um canal específico para isso no RocketChat da Orc'estra (Ex.: `chat.orcestra.com.br`).
+
+Caso o cliente esteja de acordo, essa funcionalidade entra para o conjunto de mudanças que serão implantadas na próxima _release_. Assim que esse conjunto cumprir com os objetivos do épico, uma _tag_ e seu _tarball_ são gerados e o código da `master` pode então ser integrado na _branch_ `stable`.
 
 ## 4 Processo: Gerência de Projeto
 
@@ -388,8 +412,7 @@ Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista
 
 ### 4.4 Fase de Ação
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do objetivo de melhoria ([Pág. 3, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 4.4.1 Criação da Solução
 
@@ -455,8 +478,7 @@ Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista
 
 ### 5.4 Fase de Ação
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do objetivo de melhoria ([Pág. 3, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 5.4.1 Criação da Solução
 
