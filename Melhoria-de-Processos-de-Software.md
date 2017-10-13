@@ -240,44 +240,89 @@ Claramente há uma deficiência muito grande no que diz respeito a Gerência de 
 
 ### 3.2 Fase de Diagnóstico
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Segunda fase do modelo IDEAL na qual é identificado o estado atual e o estado desejado da organização no contexto do processo ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 3.2.1 Definição do Estado Atual
 
-> Processo AS-IS
-> Descrição do Processo
+O estado atual é totalmente caótico, impossibilitando a definição de um processo formal. As informações do estado atual e do estado desejado podem ser vistos na seção abaixo.
 
 #### 3.2.2 Definição do Estado Desejado
 
-> Questionários e referências da Orc'estra sobre os desejos
+Um questionário foi aplicado com o objetivo de identificar o estado atual e os desejos da Orc'estra. A seguir é apresentado na íntegra o questionário aplicado:
+
+1. Quais tecnologias são utilizadas para desenvolvimento?
+	* **R**: A tecnologia depende do projeto, no momento está sendo desenvolvido um projeto em Java Android, e recentemente foi terminado um projeto em Rails para API e React para o _front_. Sendo que ainda são necessárias mudanças nesse projeto em Rails para API, pois o projeto Android consome da API deste outro projeto.
+1. Há treinamentos para equipe nessas tecnologias?
+	* **R**: Sim.
+1. Existe a extração de métricas referentes ao desemepenho da equipe no desenvolvimento dos projetos?
+	* **R**: Não
+1. Vocês têm _software_ em produção? Se sim, quantos?
+	* **R**: Sim, dois.
+1. Descreva objetivamente como funciona o processo de gestão de mudanças:
+	* **R**: Não há nenhum processo de gestão de mudanças especificado, caso seja necessário é feito um _go horse_.
+1. Quando um cliente reporta um _bug_, como o processo de vocês (mesmo que empírico) lida com isso?
+	* **R**: O projeto o qual estou trabalhando nesse momento é meio que o primeiro projeto da Orc'estra e ainda não foi entregue. Mas caso haja um _bug_, não há nada pensado até então em como agir sobre.
+1. Vocês orientam o desenvolvimento à metodologia ágil? Se sim, utilizam o sistema de _issues_ do Github/GitLab ou outra ferramenta de _tracking_?
+	* **R**: No presente projeto foi tentado implantar uma metodologia ágil através de algumas de suas práticas, onde foram detalhadas as histórias. Foi utilizado a ferramenta zenhub onde cada deveriam ser criadas uma _issue_ para cada história, porém conforme o projeto foi crescendo essa prática foi sendo deixada de ser utilizada. Entretanto ainda é utilizada, mas não da forma mais correta.
+1. Por qual(is) meio(s) o cliente pode reportar um erro ou fazer qualquer outra solicitação para o time de desenvolvimento?
+	* **R**: Através das reuniões e mensagens. Vale ressaltar que nenhum projeto foi finalizado até o momento e não foi pensado em meios para se reportar erros ou requisições para quando o projeto terminar.
+1. Vocês tem servidores ou contratam serviços de _cloud_? Se sim, qual?
+	* **R**: Não.
+1. Quais as atividades técnias são realizadas para melhorar o desempenho dos membros durante o desenvolvimento das soluções?
+	* **R**: O principal problema tido no atual projeto foi a falta de conhecimento dos membros do time de desenvolvimento. Pois na EJ de _software_ é difícil entrar membros com um conhecimento alto, então foram colocados 6 membros para o projeto, 3 alunos iniciantes do curso e 3 alunos mais veteranos. Dentre os mais veteranos dois saíram da EJ no começo do projeto (esse projeto tem duração de 6 meses e está no seu ultimo mês). O objetivo inicial no projeto era de se passar os conhecimentos dos membros mais veteranos para os mais novos através de treinamentos nas tecnologias, e durante o desenvolvimento seriam feito pareamento. A técnica dos pareamentos foi mantida, e foram feitos treinamentos. Mas com a saída dos membros da EJ os pareamentos não foram tão aproveitados, pois ocorriam pareamentos entre membros que não sabiam nada.
+1. Vocês trabalham com pareamento?
+	* **R**: Não.
+1. Vocês utilizam mecanismos de CI e CD? Se não, tem interesse em utilizar?
+	* **R**: Não são utilizados, nunca foi conversado nada acerca desse interesse mas eu pretendo incorporar esses mecanismos em futuros projetos por causa da quantidade de erros cometidos no atual projeto.
+1. Descreva brevemente e objetivamente (em passos) todo o workflow do desenvolvimento de uma nova feature de algum software que estão desenvolvendo.
+	* **R**: Projeto IFC
+		* O primeiro passo para o desenvolvimento de uma nova feature seria idêntificá-la;
+		* Houve uma atividade de elicitação de requisitos, após a elicitação foram identificados os TI, Épicos, Features e por fim histórias;
+		* Por conta da grande falha no começo do projeto em relação às dependências entre as histórias, foi feita uma matriz de rastreabilidade de dependências para priorização das histórias;
+		* As histórias foram priorizadas de acordo com a dependência e visão do gerente da equipe e designada a uma dupla;
+		* Por fim, vale ressaltar que no andamento desse projeto existiram inúmeras falhas em questão de gerência do projeto. Primeiramente a tecnologia de desenvolvimento foi escolhida de forma burra, o que ocasionou grande dificuldade no começo do desenvolvimento e troca de tecnologia. E o maior erro foi não conseguir empregar praticamente nada do que vemos no curso de engenharia de _software_ para que o projeto desse certo, em grande parte foi feito um _go horse_.
 
 ### 3.3 Fase de Estabelecimento
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista do objetivo de melhoria ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 3.3.1 Definição de Prioridades
 
-> Necessidades
-> Problemas
-> FILIPINI
-> Problema Central
+A equipe da Orc'estra perdeu recentemente membros experientes que seriam responsáveis pela propagação do conhecimento para os novos integrantes. Isso gerou uma defasagem técnica grave e pode ser considerado um dos principais fatores inviabilizadores de um planejamento racional das atividades de gerência de configuração de _software_.
+
+Os sintomas são claros e podem ser resumidos na seguinte lista:
+* Inexistência de gerência de mudanças
+* Dificuldade para lidar com tecnologias modernas
+* Dificuldade para lidar com a cultura técnica ágil
+* Atividades burocráticas como homologação não automatizadas
+* Inexistência de mecanismos de integração contínua
+* Inexistência de mecanismos de disponibilização contínua
+* Processo de desenvolvimento empírico
+* Atrasos nas entregas
+* Pareamentos ineficientes
+* Falta de extração e análise de métricas de produtividade
+* Equipe reativa e rígida
+* Escolhas de tecnologias inadequadas
 
 #### 3.3.2 Desenvolvimento da Abordagem
 
-> GQM / GQA
-> Outros
+Tendo em vista que não existe um processo de GCS para ser melhorado, o projeto de melhoria será na verdade um projeto de construção de um sistema automatizado de configuração que possa mitigar ao máximo a chance de acontecerem erros por inexperiência de membros. Esse sistema aplicará conceitos modernos de _DevOps_ como integração contínua, _deploy_ contínuo, ambientes de produção e homologação distintos, ferramentas que auxiliem o reporte de _bugs_ e a padronização do fluxo de contribuição para os repositórios remotos.
+
+Visto que a complexidade da proposta é de altíssimo nível técnico não haverá tempo suficiente para implementar um processo flexível em relação a mudanças. Isso significa que para que essas mudanças sejam reais e não fiquem no campo das ideias, será adotado um processo cascata para o desenvolvimento do projeto de criação de um sistema maduro de GCS. A ideia é entregar um sistema pronto e robusto ao final da disciplina e forncer os manuais e o treinamento necessário para que ele possa ser efetivo. Esse será composto por quatro fases:
+1. Planejamento e seleção de ferramentas com a diretoria
+1. Implantação das ferramentas
+1. Validação das ferramentas
+1. Treinamento da equipe para utilização do sistema
 
 #### 3.3.3 Planejamento de Ações
 
-> Definição da Solução
-> Planejamento da Solução
+Todo o conjunto de práticas e ferramental será selecionado tendo em vista o ambiente extremamente volátil de uma Empresa Júnior. Uma boa dinâmica de propagação da informação não é algo que se conquista sem alguns anos de prática e um processo bem estabelecido de gestão de pessoas. A inexistência de um processo de GCS está sabotando os empreendimentos da Orc'estra agora, esperar a propagação do conhecimento para tomar providências pode ser fatal para o futuro da empresa júnior.
+
+Tomando essas premissas como verdadeiras, a solução apresentada deve ser simples o suficiente para ser compreendida sem muita dificuldade pelos membros efetivos inexperientes e também robusta e automatizada o máximo possível para que sobreviva resilientemente às várias gerações de alunos que usufruirão desse sistema.
 
 ### 3.4 Fase de Ação
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do objetivo de melhoria ([Pág. 3, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 3.4.1 Criação da Solução
 
@@ -309,8 +354,7 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 ### 4.2 Fase de Diagnóstico
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Segunda fase do modelo IDEAL na qual é identificado o estado atual e o estado desejado da organização no contexto do processo ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 4.2.1 Definição do Estado Atual
 
@@ -323,8 +367,7 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 ### 4.3 Fase de Estabelecimento
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista do objetivo de melhoria ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 4.3.1 Definição de Prioridades
 
@@ -378,8 +421,7 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 ### 5.2 Fase de Diagnóstico
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Segunda fase do modelo IDEAL na qual é identificado o estado atual e o estado desejado da organização no contexto do processo ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 5.2.1 Definição do Estado Atual
 
@@ -392,8 +434,7 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 ### 5.3 Fase de Estabelecimento
 
-> Descrever fase IDEAL
-> Descrever período de realização e responsáveis
+Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista do objetivo de melhoria ([Pág. 2, McFeeley. B, 1996](ftp://192.58.107.24/public/documents/96.reports/pdf/hb001.96.pdf)).
 
 #### 5.3.1 Definição de Prioridades
 
