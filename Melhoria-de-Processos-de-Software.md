@@ -166,7 +166,7 @@ Processo que fornece subsídios para estabelecer e manter a integridade dos prod
 * Controle de mudanças nos itens de configuração;
 * _Build_ de produtos de trabalho a partir do sistema de gestão de configuração ou fornecimento de especificações para fazê-lo;
 * Manutenção da integridade dos _baselines_;
-* Disponbilização do _status_ e dos dados atuais de configuração para desenvolvedores, usuários finais e clientes.
+* Disponibilização do _status_ e dos dados atuais de configuração para desenvolvedores, usuários finais e clientes.
 
 Possui como metas e práticas específicas ([Pág. 119, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf)):
 * **SG 1** Estabelecer _baselines_:
@@ -355,8 +355,13 @@ Caso o cliente esteja de acordo, essa funcionalidade entra para o conjunto de mu
 
 ## 4 Processo: Gerência de Projeto
 
-> Descrever Processo
-> Referenciar CMMI
+Processo responsável pelo planejamento, monitoramento e controle de projetos ([Pág. 55, CMMI-DEV v1.2, 2006](https://www.sei.cmu.edu/library/assets/whitepapers/cmmi-dev_1-2_portuguese.pdf)). Envolve:
+* Planejamento de projeto;
+* Monitoramento e controle de projeto;
+* Gestão de contrato com fornecedores;
+* Gestão integrada de projeto;
+* Gestão de riscos;
+* Gestão quantitativa de projeto.
 
 ### 4.1 Fase de Iniciação
 
