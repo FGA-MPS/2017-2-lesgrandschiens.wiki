@@ -305,7 +305,7 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 #### 4.1.1 Definição do Contexto
 
-> Descrever contexto da Orc'estra
+Atualmente a Orc'estra não segue um processo definido formalmente. As documentações formais que existem entre a Orc'estra e o cliente é um contrato, dentro da empresa os colaboradores documentam as histórias de usuário, documento de visão, documentos relacionados a gamificação e a própria codificação. Apesar de não existir um processo formal, os colaboradores seguem um hábito híbrido, no qual sua parte ágil é a metodologia Scrum. Entretanto os hábitos virtuosos da empresa, que lembram processos não definidos, é perdido quando os prazos são reduzidos ou os prazos estão para ser esgotar. A empresa neste ano (2017) teve 2 projetos realizados, sendo o último finalizado em outubro. No primeiro projeto, a execução de gerência de projeto foi simples, visto que foi um processo _trainee_ (PT). Entretanto no segundo projeto não existiu documentação acerca da gerência de projeto, sendo como resultado vários erros e correções, correções que ao invés de serem preventivas foram corretivas.  
 
 ### 4.2 Fase de Diagnóstico
 
@@ -314,6 +314,7 @@ Os papéis, responsabilidades e atores são definidos a seguir:
 
 #### 4.2.1 Definição do Estado Atual
 
+A Orc'estra, como anteriormente descrito, não possui um processo de _software_ bem definido e formal, dessa forma, foi feita duas reuniões presenciais com o Paulo Calado, presidente da empresa. Além das reuniões foi feito um questionário sobre o estado atual da Orc'estra, no qual o presidente respondeu. Nas reuniões ele descreveu brevemente como ocorria o trabalho dos colaboradores em relação a gerência de projetos, logo em seguida os hábitos de desenvolvimento de projetos da empresa foi mapeado em um processo. Esse processo foi finalizado e validado na segunda reunião. De fato, o último projeto foi desenvolvido como descrito no _AS-IS_. 
 > Processo AS-IS
 > Descrição do Processo
 
