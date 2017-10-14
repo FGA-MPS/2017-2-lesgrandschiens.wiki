@@ -446,8 +446,21 @@ Segunda fase do modelo IDEAL na qual é identificado o estado atual e o estado d
 #### 4.2.1 Definição do Estado Atual
 
 A Orc'estra, como anteriormente descrito, não possui um processo de _software_ bem definido e formal, dessa forma, foi feita duas reuniões presenciais com o Paulo Calado, presidente da empresa. Além das reuniões foi feito um questionário sobre o estado atual da Orc'estra, no qual o presidente respondeu. Nas reuniões ele descreveu brevemente como ocorria o trabalho dos colaboradores em relação a gerência de projetos, logo em seguida os hábitos de desenvolvimento de projetos da empresa foi mapeado em um processo. Esse processo foi finalizado e validado na segunda reunião. De fato, o último projeto foi desenvolvido como descrito no _AS-IS_.
-> Processo AS-IS
-> Descrição do Processo
+
+* Macro processo
+![Macro Processo](as-is/macroProcesso.jpg)
+
+* Definir a equipe
+![Definir a equipe](as-is/1subProcesso.jpg)
+
+* Planejar Projeto
+![Planejar Projeto](as-is/2subProcesso.jpg)
+
+* Desenvolver Projeto
+![Desenvolver Projeto](as-is/3subProcesso.jpg)
+
+* Entregar Projeto
+![Entregar Projeto](as-is/4subProcesso.jpg)
 
 #### 4.2.2 Definição do Estado Desejado
 
@@ -533,7 +546,27 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 
 #### 4.4.1 Criação da Solução
 
-> Processo TO-BE
+* Macro processo
+![Macro Processo](to-be/macroProcesso.jpg)
+
+* Definição da equipe
+![Definição da equipe](to-be/1subProcesso.jpg)
+
+* Planejamento do Projeto
+![Planejamento do Projeto](to-be/2subProcesso.jpg)
+
+* Desenvolvimento do Projeto
+![Desenvolvimento do Projeto](to-be/3subProcesso.jpg)
+
+* Entregar Projeto
+![Entregar Projeto](to-be/4subProcesso.jpg)
+
+* Gerenciar Tempo
+![Gerenciar Tempo](to-be/5subProcesso.jpg)
+
+* Gerenciar Recursos do Projeto
+![Gerenciar Tempo](to-be/6subProcesso.jpg)
+
 > Descrição do Processo
 
 ## 5 Processo: Gerência de Requisitos
