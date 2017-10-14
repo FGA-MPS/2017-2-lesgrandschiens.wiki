@@ -537,8 +537,9 @@ _Gaps_ identificados:
 
 #### 4.3.3 Planejamento de Ações
 
-> Definição da Solução
-> Planejamento da Solução
+A empresa junior Orc'estra necessita de um aprimoramento na parte de gerencia de projetos, visto a falta de um processo bem definido e legítimo, para que seus problemas em relação ao gerenciamento de projetos sejam sanados. De fato a empresa está tendo problemas, perdendo tempo e recursos pela falta de organização no tange gerenciamento de projeto.
+
+Um processo bem definido com papéis e responsabilidade, no qual a empresa poderá seguir, já será um bom avanço visto que atualmente a empresa não possui um processo, sendo o AS-IS um processo mapeado pelo habito de trabalho que existe hoje dentro da empresa.
 
 ### 4.4 Fase de Ação
 
