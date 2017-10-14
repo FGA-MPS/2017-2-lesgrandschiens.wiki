@@ -387,13 +387,41 @@ Segunda fase do modelo IDEAL na qual é identificado o estado atual e o estado d
 
 #### 4.2.1 Definição do Estado Atual
 
-A Orc'estra, como anteriormente descrito, não possui um processo de _software_ bem definido e formal, dessa forma, foi feita duas reuniões presenciais com o Paulo Calado, presidente da empresa. Além das reuniões foi feito um questionário sobre o estado atual da Orc'estra, no qual o presidente respondeu. Nas reuniões ele descreveu brevemente como ocorria o trabalho dos colaboradores em relação a gerência de projetos, logo em seguida os hábitos de desenvolvimento de projetos da empresa foi mapeado em um processo. Esse processo foi finalizado e validado na segunda reunião. De fato, o último projeto foi desenvolvido como descrito no _AS-IS_. 
+A Orc'estra, como anteriormente descrito, não possui um processo de _software_ bem definido e formal, dessa forma, foi feita duas reuniões presenciais com o Paulo Calado, presidente da empresa. Além das reuniões foi feito um questionário sobre o estado atual da Orc'estra, no qual o presidente respondeu. Nas reuniões ele descreveu brevemente como ocorria o trabalho dos colaboradores em relação a gerência de projetos, logo em seguida os hábitos de desenvolvimento de projetos da empresa foi mapeado em um processo. Esse processo foi finalizado e validado na segunda reunião. De fato, o último projeto foi desenvolvido como descrito no _AS-IS_.
 > Processo AS-IS
 > Descrição do Processo
 
 #### 4.2.2 Definição do Estado Desejado
 
-> Questionários e referências da Orc'estra sobre os desejos
+Foi realizado um questionário com o Paulo Calado, presidente da Orc'estra, no qual avalia o atual estado da Orc'estra e seu estado desejado.
+Questinário:
+
+1. Como é estabelecido atualmente a GP da Orc'estra?
+
+	Resposta: A equipe é “auto gerenciável”. As aspas estão aí pois a equipe consegue (quase sempre) se organizar e resolver os próprios problemas, realizam as dailies, preparam materiais para reunião com o cliente, etc. Quando é um problema mais crítico eles acionam o diretor de projetos para que ele tome alguma medida. Não há documentos formais definindo o Scrum Master, ou a periodicidade das reuniões, são acordos em geral, verbais, ou formalizado em reuniões com o diretor de projetos. Agora quanto a documentos e atividades específicas de GP, elas acabam por não ocorrer. A equipe acaba por adotar o clássico ‘go horse’.
+
+2. Quantos projetos foram realizados neste ano?
+
+	Resposta: Dois, no entanto um foi durante o processo trainee (PT) e o outro que irá ser encerrado em outubro.
+
+3. Para cada projeto, como foi/(está sendo) realizado a GP?
+
+	Resposta: Como o projeto do PT era de curta duração, a gerência foi mais simples também. Um cronograma bastou para que o projeto fosse executado conforme esperado. Já para o segundo projeto, um tanto quanto mais crítico, não houve preocupação por parte dos envolvidos em elaborar documentos que auxiliassem na gerência do projeto. Ao se deparar com os problemas causados pela ausência desses documentos, já era tarde e as medidas que foram tomadas em sua grande maioria foram medidas corretivas, ao invés de preventivas. Para não dizer que não há nada, há registros de alguns post morten realizados com o time no final das entregas que eu pude acompanhar. Para o final do projeto é previsto que façamos um documento com todos os aprendizados obtidos ao longo do projeto, para evitar que os mesmos erros se repitam.
+
+4. Quais os pontos fortes identificados na atual GP? E quais os pontos a melhorar?
+
+	Resposta: Ponto forte não há, haja visto que não há uma Gerência de Projetos clara, e essa já é a resposta para a pergunta seguinte.
+
+5. Há documentação acerca da execução dos projetos que podem ser disponibilizados?
+
+	Resposta: Que tipo de documentos se fazem úteis para vocês? Acredito não termos muitos documentos da Gerência do Projeto, temos mais tratando sobre a execução (Doc de Visão, de Métricas, etc).
+
+6. Há documentação acerca do planejamento de GP da Orc'estra?
+Resposta: Idem à resposta da pergunta 4.
+
+7. Quais as expectativas no que tange à GP para os próximos 2 meses? E para o próximo ano?
+
+	Resposta: Finalizar o projeto para que possam ser levantados os dados sobre a experiência do projeto e como ele poderá impactar nos próximos projetos. A Orc’estra é feita de aprendizado, a cada erro, tentamos aprender com ele para evitar cair no mesmo lugar repetidas vezes. Para o próximo ano espera-se uma diretoria mais preparada, capacitada em gerência de projetos, para coordenar os futuros projetos que virão para a Orc’estra.
 
 ### 4.3 Fase de Estabelecimento
 
@@ -401,10 +429,61 @@ Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista
 
 #### 4.3.1 Definição de Prioridades
 
-> Necessidades
-> Problemas
-> FILIPINI
-> Problema Central
+##### 4.3.1.1 5W2H
+
+|Tipo|Descrição|Resposta|
+|-----|----------------|-----------------------------------------------|
+|What|O que será feito?|Melhoria no processo de gerenciamento de projetos da start up Orc’estra.|
+|Where|Onde (em que local) será feito?| Startup Orc'estra|
+|Why|Por que isso será feito?|Será feito pois atualmente a start up não possui um processo documentado para a realização da gerência de projetos.|
+|Who|Quem irá fazer?|Equipe da discplina de Melhoria de Processos de Software da Universidade de Brasília.|
+|When|Quando será feito?|Entre os meses de setembro e dezembro de 2017|
+|How|Como será feito?|A equipe de Melhoria foi dividida em 3 subequipes, sendo elas: Gerência de Configuração, Gerência de Qualidade e Gerência de Projetos. Desta forma serão realizados os processos AS-IS para que seja mapeado a forma atual de gerenciamento, TO-BE para mapear uma proposta de melhoria e os dois primeiros estágios do ciclo IDEAL, sendo eles Inicialização e Diagnóstico.|
+|How much|Quanto custará?|Por ser um processo voltado para uma disciplina acadêmica, não haverá custos financeiros.|
+
+
+##### 4.3.1.2 Goal Question Metric
+
+Goal: Diminuição dos Atrasos dos Projetos.
+Questions:
+Existe um processo formal sendo seguido?
+Como a equipe gere as mudanças que ocorrem ao longo do projeto?
+Como são delegadas as atividades dentro das equipes ?
+Há comunicação entre os departamentos ?
+As equipes entregam os artefatos dentro das datas especificadas ?
+Quantos projetos foram entregues com atraso?
+Qual média de tempo de atraso dos projetos ?
+A equipe desenvolve algum planejamento para o projeto a ser desenvolvido?
+Metrics:
+Número de projetos com atraso
+Planejamento estratégico para o desenvolvimento
+Processo Formal de desenvolvimento
+Plano de gerenciamento de riscos
+
+##### 4.3.1.3 GAPS identificados
+
+* Não há registro de decisões tomadas durante as atividades.
+* Não há definição de artefatos que possam ser desenvolvidos para auxiliar os times.
+* Não há registro de falhas, erros e acertos.
+* Não há um levantamento de aprendizagem técnica do time durante o desenvolvimento das atividades.
+* Não há definição de uma estratégia para definir os trabalhos nas atividades, há apenas para definir os membros que a farão.
+* Não há uma gestão de mudanças durante o projeto.
+* Não há uma gestão de riscos.
+* Não há comunicação entre departamento. Somente gestão de pessoas que pergunta como os demais estão (apenas coleta de feedback), mas apenas de 2 em 2 meses.
+* Falta proatividade dos membros que estão em projetos. Se o diretor não cobrar os membros procrastinam.
+* Desmotivação é um grande problema, junto a rotatividade. São os principais causadores de atrasos e não há uma estratégia para ser tomada quando acontece um desses problemas.
+* Comunicação dentro do projeto tem falhas, inclusive já ocorreu de duas pessoas estarem fazendo exatamente a mesma atividade.
+* Produtividade é afetada por falta de gestão de riscos.
+* Existem poucos planejamentos e nem todos são seguidos.
+* Não é costumeiro pensar em um plano B para os problemas que podem acontecer. Quando estes acontecem, são deslocados às pressas algumas pessoas para tentar resolver.
+
+##### 4.3.1.3 Fishbone
+
+![Fishbone](Fishbone.jpg)
+
+##### 4.3.1.4 SWOT
+
+![SWOT](SWOT.png)
 
 #### 4.3.2 Desenvolvimento da Abordagem
 
