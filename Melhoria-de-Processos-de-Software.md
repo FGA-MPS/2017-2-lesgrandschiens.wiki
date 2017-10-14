@@ -326,8 +326,6 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 
 #### 3.4.1 Criação da Solução
 
-> Processo TO-BE
-
 Primeiramente serão listadas as ferramentas que serão utilizadas para fomentar a adoção de práticas de _DevOps_ (desenvolvimento e operações). Isto é, tendo em vista a necessidade de se automatizar os procedimentos burocráticos manuais, devemos incorporar o perfil do desenvolvedor moderno - pró-ativo, evolutivo e contínuo - na mecanização do gerenciamento da infraestrutura de desenvolvimento, historicamente reativa e caótica.
 
 Ferramentas:
@@ -568,7 +566,25 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 * Gerenciar Recursos do Projeto
 ![Gerenciar Tempo](to-be/6subProcesso.jpg)
 
-> Descrição do Processo
+
+O gerenciamento de projetos é a aplicação de métodos, ferramentas, técnicas e competências para um projeto, e este é realizado por meio de processos que estejam alinhados com a visão sistêmica [ISO 21500]. Seguindo esta ideia, a equipe de qualidade deste projeto apresenta uma lista de técnicas e ferramentas que podem otimizar a gestão de projetos realizada pela empresa. Observando a necessidade de transparência de atividades e entrega de valor ao cliente, a confecção de alguns artefatos poderiam contribuir consideravelmente no planejamento de cada projeto, o que não é feito atualmente.
+
+* **Artefatos**:
+	* **Relação de Membros**: Este tipo de controle contribui de termos de gestão de recursos e gestão do conhecimento. Ao estabelecer uma equipe para cada projeto, é possível acompanhar os membros em suas atividades, seja identificando gargalos, verificando produtividade ou validando a necessidade de realocação de recursos;
+	* **EAP**: Uma Estrutura Analítica do Projeto (EAP) fornece um esquema para identificação e organização das atividades lógicas de um projeto a serem gerenciadas;
+	* **Análise de Riscos**: Este tipo de análise prevê situações e acontecimento que podem ocorrer durante o projeto, e se torna essencial a empresa principalmente por terem projetos de longa execução. As estimativas dos riscos previne seu acontecimento, preparando a equipe para sua ocorrência, além de oferecer insumos para as estimativas de esforço e custo do projeto;
+	* **Relação de Atividades**: Este artefato consiste em uma lista com as atividades que devem ser desenvolvidas ao longo do projeto, pode ser construída utilizando macro atividades, porém devem compreender todas as fases do projeto. Este documento é entrada para a construção do cronograma do projeto;
+	* **Planejamento de Custos**: Ainda durante a fase de planejamento do projeto, é essencial a realização de previsão dos custos relacionados a cada projeto, desde locomoção para reuniões periódicas com o cliente quando materiais físicos que podem fazer parte do desenvolvimento da solução.
+	* **Documento de Visão**: Este artefato reuni os principais resultados adquiridos anteriormente, na fase de planejamento, em que é definido e acordado o escopo do projeto, além de requisitos funcionais e não funcionais do produto. A validação deste documento entre as partes interessadas auxilia a estabelecer expectativas e amenizar os riscos;
+	* **Cronograma do Projeto**: Já este artefato pode ser modificado várias vezes durante a execução do projeto, mas, inicialmente, é esperado que, a partir da relação de atividades pré-definida, seja identificado o caminho crítico do projeto, ou seja, a identificação de funcionalidades ou histórias de usuário que não podem atrasar ou terem falhas. A criação de um cronograma afeta todas as partes interessadas em um projeto com relação a responsabilidade e produtos de cada entrega do projeto.
+
+O processo de Gerenciamento de Projetos inicia na Definição da Equipe de Desenvolvimento do projeto, neste, há participação do Diretor e Gerente de Projetos da empresa, em que é analisado o contexto do projeto, averiguando os tipos de conhecimentos necessários. É feito uma varredura de recursos humanos em busca de melhores membros para tal projeto, analisando a capacidade técnica e disponibilidade do membro.
+
+Em seguida, após alinhamento da equipe, é iniciada a fase de preparação ou planejamento do projeto, em que todos os membros analisam o contexto conjuntamente e iniciam a descrição das atividades necessárias para entrega de solução ao problema. É nesta etapa que são discutidos os pormenores com o cliente, afim de esclarecer todo o escopo do projeto, requisitos, modelagem do problema, necessidades a serem supridas e etc.
+
+Após a parte de planejamento de todo o projeto, temos a execução do mesmo, em que o gerente de projetos possui a grande atividade de monitoramento e controle. Desde definir os pares para desenvolvimento (_pair programming_) até a validação da conclusão da história de usuário. Os dois subprocessos desta fase está atrelado ao gestor de projetos e constitui em gerenciar o tempo e gerenciar os recursos do projeto.
+
+Já na última parte do processo, temos a fase de entrega do produto ao cliente. Esta entrega pode ser uma única, ou parcial e periódica, a depender do projeto. O processo desta fase se resume em preparação para reunião com o cliente, lembrando-o da atividade de marcação de reunião antecipadamente, a preparação da apresentação, a conferência de pendências e assinatura do termo de aceite do produto.
 
 ## 5 Processo: Gerência de Requisitos
 
