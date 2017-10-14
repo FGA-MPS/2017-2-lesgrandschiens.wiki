@@ -646,7 +646,9 @@ Foi definido, em acordo com os _stakeholders_, que não seria mapeado o estado a
 
 #### 5.2.2 Definição do Estado Desejado
 
-Segundo a alta gerência da Orc'estra, espera-se para o contexto de gerência de requisitos um mapeamento que facilite
+Segundo a alta gerência da Orc'estra, espera-se para o contexto de gerência de requisitos um mapeamento que facilite a manutenção ao longo do contínuo desenvolvimento iterativo de um projeto. Tal mapeamento deve abstrair o sistema em um nível macro, considerando os principais entregáveis do projeto, e em nível micro, considerando as nuances de cada requisito de desenvolvimento do produto.
+
+É de interesse, adicionalmente, a capacidade do processo de ser integrado à sistemas _web_ de gerenciamento de requisitos simples e de fácil manutenção.
 
 ### 5.3 Fase de Estabelecimento
 
@@ -654,20 +656,54 @@ Terceira fase do modelo IDEAL na qual é planejado a execução para a conquista
 
 #### 5.3.1 Definição de Prioridades
 
-> Necessidades
-> Problemas
-> FILIPINI
-> Problema Central
+As principais necessidades do no que tange a gerência de requisitos são:
+* Ser capaz de mapear requisitos em nível de negócio e de produto de forma coesa e enxuta;
+* Ser capaz de rastrear requisios entre os níveis, partindo do nível de negócio até nas tarefas de desenvolvimento;
+* Ser de fácil entendimento e de rápida absorção, buscando mitigar as consequências do estado volátil da empresa.
+
+No que tange o processo atual, foi realizado a avaliação simplificada do [SCAMPI Classe C](http://partners.cmmiinstitute.com/cmmi-appraisals/cmmi-appraisal-classes/) utilizando da tabela **FILIPININY** por 3 integrantes da equipe de MPS:
+
+|Prática|FI|LI|PI|NI|NY|Resultado|
+|-------|--|--|--|--|--|---------|
+|SP 1.1|0|0|3|0|0|PI|
+|SP 1.2|0|0|2|1|0|PI|
+|SP 1.3|0|0|0|3|0|NI|
+|SP 1.4|0|0|0|3|0|NI|
+|SP 1.5|0|0|0|3|0|NI|
+|GP 1.1|0|0|0|3|0|NI|
+|GP 2.1|0|0|0|3|0|NI|
+|GP 2.2|0|1|2|0|0|PI|
+|GP 2.3|0|1|2|0|0|PI|
+|GP 2.4|0|0|3|0|0|PI|
+|GP 2.5|0|0|2|1|0|PI|
+|GP 2.6|0|0|0|3|0|NI|
+|GP 2.7|0|0|0|3|0|NI|
+|GP 2.8|0|0|0|3|0|NI|
+|GP 2.9|0|0|0|3|0|NI|
+|GP 2.10|0|0|0|3|0|NI|
+|GP 3.1|0|0|0|3|0|NI|
+|GP 3.2|0|0|0|3|0|NI|
+|GP 4.1|0|0|0|3|0|NI|
+|GP 4.2|0|0|0|3|0|NI|
+|GP 5.1|0|0|0|3|0|NI|
+|GP 5.2|0|0|0|3|0|NI|
+
+Resultando, assim, na inadimplência ao CMMI. Faz-se, portanto, necessário cumpri as metas específicas e pelo menos metade das práticas genéricas de nível 2. O problema central do processo está na dificuldade em manter requisitos e aplicar o processo.
 
 #### 5.3.2 Desenvolvimento da Abordagem
 
-> GQM / GQA
-> Outros
+Tendo em vista que o projeto atual possui solidez e está de acordo com o _framework_ SAFe mas é impraticável no contexto da Orc'estra, o projeto de melhoria buscará:
+* Automatizar a rastreabilidade utilizando de ferramentas;
+* Simplificar o envolvimento do time com os requisitos, alinhado à gerência de configuração de _software_;
+* Simplificar o envolvimento da alta gerência com os requisitos, alinhado às políticas organizacionais da empresa júnior;
+* Adotar as premissas de _minimum valuable product_ como objetivos das iterações de desevolvimento;
+* Adotar as premissas agéis de evolução de requisitos de forma iterativa e setorizada.
 
 #### 5.3.3 Planejamento de Ações
 
-> Definição da Solução
-> Planejamento da Solução
+O projeto de melhoria irá utilizar do _framework_ [SAFe](http://www.scaledagileframework.com/) em nível de portfólio e de time, retirando o gerenciamento em nível intermediário com o objetivo de simplificação. Épicos e _user stories_ serão mantidos em sistema próprio para gerenciamento de requisitos, enquanto que as tarefas de cada _user story_ será mantida no sistema de controle de projetos de desenvolvimento.
+
+A alta gerência irá manter requisitos de negócios e validar requisitos do produto, enquanto a equipe de desenvolvimento irá manter as _user stories_ e as tarefas.
 
 ### 5.4 Fase de Ação
 
@@ -675,5 +711,14 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 
 #### 5.4.1 Criação da Solução
 
-> Processo TO-BE
-> Descrição do Processo
+![Processo TO-BE](to-be/gr-orcestra.png)
+
+O processo inicia definindo os _stakeholders_ do contexto de negócio. Tais _stakeholders_ atuarão diretamente com a alta gerência para definir o escopo de alto nível do projeto e sua eventual manutenção.
+
+A elicitação de épicos ocorre em uma reunião com os _stakeholders_, mapeando os principais requisitos de negócio do projeto. Após a elicitação, é priorizado os mesmos com o objetivo de selecionar um épico para desenvolvimento inicial.
+
+Com o épico priorizado, é feito o mapeamento das características e necessidades, sumarizando os critérios de aceitação do mesmo.
+
+De posse do épico priorizado e mapeando, o time define com os _stakeholders_ os responsáveis por definir, priorizar e validar os requisitos em nível de produto. O processo segue de forma análoga aos épicos com as histórias de usuário no nível de time. Após a priorização das histórias, é feito os critérios de aceitação das mesmas, e destes critérios definidos as tarefas de cada história da _sprint_ corrente.
+
+A _sprint_ é executada e as histórias de usuário desenvolvidas conforme os requisitos. Conexões iterativas são definidas ao término da _sprint_ com o objetivo de, continuamente, definir, mapear e priorizar requisitos de forma que o produto final seja plenamente desenvolvido.
