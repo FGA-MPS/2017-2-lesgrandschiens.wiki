@@ -729,12 +729,14 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 
 ![Processo TO-BE](to-be/gr-orcestra.png)
 
-O processo inicia definindo os _stakeholders_ do contexto de negócio. Tais _stakeholders_ atuarão diretamente com a alta gerência para definir o escopo de alto nível do projeto e sua eventual manutenção.
+O processo  é iniciado a nível de gerência, definindo os _stakeholders_ do contexto de negócio. Tais _stakeholders_ atuarão diretamente com a alta gerência para definir o escopo de alto nível do projeto e sua eventual manutenção.
 
-A elicitação de épicos ocorre em uma reunião com os _stakeholders_, mapeando os principais requisitos de negócio do projeto. Após a elicitação, é priorizado os mesmos com o objetivo de selecionar um épico para desenvolvimento inicial.
+A elicitação de épicos ocorre em uma reunião com os _stakeholders_, mapeando os principais requisitos de negócio do projeto. Após a elicitação,ocorre a priorização de um épico para desenvolvimento inicial.
 
 Com o épico priorizado, é feito o mapeamento das características e necessidades, sumarizando os critérios de aceitação do mesmo.
 
-De posse do épico priorizado e mapeando, o time define com os _stakeholders_ os responsáveis por definir, priorizar e validar os requisitos em nível de produto. O processo segue de forma análoga aos épicos com as histórias de usuário no nível de time. Após a priorização das histórias, é feito os critérios de aceitação das mesmas, e destes critérios definidos as tarefas de cada história da _sprint_ corrente.
+De posse do épico priorizado e mapeado, o time define com os _stakeholders_ os responsáveis por definir, priorizar e validar os requisitos em nível de produto.
 
-A _sprint_ é executada e as histórias de usuário desenvolvidas conforme os requisitos. Conexões iterativas são definidas ao término da _sprint_ com o objetivo de, continuamente, definir, mapear e priorizar requisitos de forma que o produto final seja plenamente desenvolvido.
+O mesmo processo ccorrerá de forma análoga aos épicos com as histórias de usuário a nível de time. Serão selecionados os _stakeholders_ do produto, elicitadas e priorizadas as histórias de usuário. Após a priorização das histórias, são feito os critérios de aceitação das mesmas, e destes critérios definidos as tarefas de cada história da _sprint_ corrente.
+
+A _sprint_ é executada e as histórias de usuário são desenvolvidas conforme os requisitos. Conexões iterativas são definidas ao término da _sprint_ com o objetivo de, continuamente, definir, mapear e priorizar requisitos de forma que o produto final seja plenamente desenvolvido.
