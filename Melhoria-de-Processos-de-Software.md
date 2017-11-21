@@ -521,22 +521,33 @@ _Gaps_ identificados:
 ![Fishbone](Fishbone.jpg)
 
 #### 4.3.2 Desenvolvimento da Abordagem
+##### 4.3.2.1 Objetivos
+###### O.1. Mitigar/Prevenir Atrasos
+|**Analisar**| desenvolvimento do projeto |
+|:---:|:---:|
+|**Com o propósito de**|melhorar|
+|**Com respeito a**    |Atrasos|
+|**Sobre o ponto de vista do**|time|
+|**No contexto da**   |Orc'estra|
 
-* _**Goal**_: Diminuição dos Atrasos dos Projetos.
-	* _**Questions**_:
-		* Existe um processo formal sendo seguido?
-		* Como a equipe gere as mudanças que ocorrem ao longo do projeto?
-		* Como são delegadas as atividades dentro das equipes?
-		* Há comunicação entre os departamentos?
-		* As equipes entregam os artefatos dentro das datas especificadas?
-		* Quantos projetos foram entregues com atraso?
-		* Qual média de tempo de atraso dos projetos?
-		* A equipe desenvolve algum planejamento para o projeto a ser desenvolvido?
-	* _**Metrics**_:
-		* Número de projetos com atraso;
-		* Planejamento estratégico para o desenvolvimento;
-		* Processo Formal de desenvolvimento;
-		* Plano de gerenciamento de riscos.
+##### 4.3.2.2 Questões
+|||
+|:---:|:---:|
+|**Foco na Qualidade** <br/> **- Q.1.1** Os membros estão motivados? <br/> **- Q.1.2** A comunicação esta bem estabelecida? <br/>|**Fatores de variação** <br/> - Rotatividade dos membros; <br> - Produtividade abaixo da expectativa <br> - Conhecimento técnico do time; <br> - Ocorrerem mudanças continuamente no projeto  <br> - Problemas pessoais afetarem o time <br> - Risco de desligamento, da faculdade, de membro|
+|**Hipótese de baseline** <br/> - Ter uma ferramenta para controle do fluxo de trabalho <br> - Ter um Planejamento de Projeto completo <br> Todos utilizarem as ferramentas definidas|**Impacto das hipóteses de _baseline_**<br/> - Retrabalho na execução das mesmas tarefas;<br> - Informação não chegar ao seu destino final; <br> |
+
+##### 4.3.2.2 Métricas
+
+|Métrica|M.1.1.1 - XXXXX|
+|---|---|
+|**Objetivo da Medição**| |
+|**Descrição**| |
+|**Fórmula**| |
+|**Escala da Medição**| |
+|**Coleta**| |
+|**Procedimentos**|  |
+|**Análise**| |
+|**Providências**|- |
 
 #### 4.3.3 Planejamento de Ações
 
