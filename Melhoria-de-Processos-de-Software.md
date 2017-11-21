@@ -533,21 +533,41 @@ _Gaps_ identificados:
 ##### 4.3.2.2 Questões
 |||
 |:---:|:---:|
-|**Foco na Qualidade** <br/> **- Q.1.1** Os membros estão motivados? <br/> **- Q.1.2** A comunicação esta bem estabelecida? <br/>|**Fatores de variação** <br/> - Rotatividade dos membros; <br> - Produtividade abaixo da expectativa <br> - Conhecimento técnico do time; <br> - Ocorrerem mudanças continuamente no projeto  <br> - Problemas pessoais afetarem o time <br> - Risco de desligamento, da faculdade, de membro|
-|**Hipótese de baseline** <br/> - Ter uma ferramenta para controle do fluxo de trabalho <br> - Ter um Planejamento de Projeto completo <br> Todos utilizarem as ferramentas definidas|**Impacto das hipóteses de _baseline_**<br/> - Retrabalho na execução das mesmas tarefas;<br> - Informação não chegar ao seu destino final; <br> |
+|**Foco na Qualidade** <br/> **- Q.1.1** Os membros estão motivados? <br/> **- Q.1.2** A comunicação esta bem estabelecida? <br/> **- Q.1.3** O cronograma esta sendo seguido? <br/>|**Fatores de variação** <br/> - Rotatividade dos membros; <br> - Produtividade abaixo da expectativa <br> - Conhecimento técnico do time; <br> - Ocorrerem mudanças continuamente no projeto  <br> - Problemas pessoais afetarem o time <br> - Risco de desligamento, da faculdade, de membro|
+|**Hipótese de baseline** <br/> - Ter uma ferramenta para controle do fluxo de trabalho e comunicação<br> - Ter um Planejamento de Projeto completo <br> - Todos utilizarem as ferramentas definidas<br>Ter um processo interno de comunicação|**Impacto das hipóteses de _baseline_**<br/> - Retrabalho na execução das mesmas tarefas;<br> - Informação não chegar ao seu destino final; <br> |
 
 ##### 4.3.2.2 Métricas
 
-|Métrica|M.1.1.1 - XXXXX|
+|Métrica|M.1.1.1 - Quadro de Sentimentos|
 |---|---|
-|**Objetivo da Medição**| |
-|**Descrição**| |
-|**Fórmula**| |
-|**Escala da Medição**| |
-|**Coleta**| |
-|**Procedimentos**|  |
-|**Análise**| |
-|**Providências**|- |
+|**Objetivo da Medição**| Garantir que os membros estejam se sentindo bem com o trabalho. |
+|**Fórmula**| (Σ Sentimento do dia)/total de dias |
+|**Escala da Medição**| Racional |
+|**Coleta**| **Responsável:** Gerente do projeto <br> **Periodicidade ou Evento:** Semanal<br>**Ferramenta:** Quadro de Sentimentos |
+|**Procedimentos**| Cada membro deverá diariamente atualizar seu quadro com o seu grau de sentimento, onde a escala varia de 0 à 5 |
+|**Análise**| **Excelente:** > 4.5<br> **Bom:** > 3.5 <br>**Mediano:** > 2.5 <br>**Baixo:** > 1 <br>**Péssimo:** < 1|
+|**Providências**| O time conversar com a pessoa que esta com os sentimentos menores que mediano para verificar o que o esta incomodando de modo a encontrarem uma solução juntos.<br>Se o time inteiro estiver com sentimento menor ou igual a mediano, o time analisar o projeto e efetuar mudanças no modo de execução|
+
+|Métrica|M.1.2.1 - Falhas de comunicação |
+|---|---|
+|**Objetivo da Medição**| Mitigar problemas de desenvolvimento do projeto derivados da comunicação interna. |
+|**Descrição**| Pode-se considerar falha de comunicação: <ul><li>A informação não chegou no destinatário dentro do tempo previsto</li><li>Duas ou mais pessoas efetuando a mesma tarefa</li><li>Gerente não esta ciente de alguma atividade que o time esta desenvolvendo</li><li>Utilização incorreta das ferramentas de comunicação definidas.</li></ul> |
+|**Fórmula**| total de ocorrências x sprint  |
+|**Escala da Medição**| Racional |
+|**Coleta**| **Responsável:** Gerente do projeto <br> **Periodicidade ou Evento:** Final de cada Sprint<br>**Ferramenta:** Planilha |
+|**Procedimentos**| Final de cada sprint verificar quantidade de ocorrências (definidas em **Descrição**)|
+|**Análise**| **Excelente:** 0<br> **Bom:** < 2 <br>**Mediano:** < 4 <br>**Baixo:** < 6 <br>**Péssimo:** >= 6|
+|**Providências**| Caso esteja __mediano__, efetuar treinamento e orientações sobre o processo de comunicação; <br>Caso esteja __baixo__, verificar possíveis mudanças no processo de comunicação estabelecido;<br>Caso esteja __péssima__ criar um novo plano e um novo processo de comunicação|
+
+|Métrica|M.1.3.1 - Burndown|
+|---|---|
+|**Objetivo da Medição**| Garantir que os membros estejam em dia com as atividades do trabalho. |
+|**Fórmula**| Gráfico Histórias x Tempo. <br>Valores: Total de historias planejadas e total de historias entregues  |
+|**Escala da Medição**| Racional |
+|**Coleta**| **Responsável:** Gerente do projeto <br> **Periodicidade ou Evento:** Final de cada Sprint<br>**Ferramenta:** Planilha |
+|**Procedimentos**| Final de cada sprint verificar features não entregues |
+|**Análise**| **Excelente:** > 4.5<br> **Bom:** > 3.5 <br>**Mediano:** > 2.5 <br>**Baixo:** > 1 <br>**Péssimo:** < 1|
+|**Providências**| Verificar se a capacidade técnica do time é suficiente e se não for efetuar a adesão de pelo menos um membro mais capacitado. Se for suficiente, verificar e atualizar o planejamento. |
 
 #### 4.3.3 Planejamento de Ações
 
