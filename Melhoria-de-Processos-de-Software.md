@@ -571,6 +571,9 @@ Antes da escolha da equipe de um projeto, é realizado o estudo dos requisitos t
 
 * Planejamento do Projeto
 ![Planejamento do Projeto](to-be/2subProcesso.jpg)
+Obedecendo histórico da empresa e metodologia de desenvolvimento adotada, o cliente deverá fazer parte do planejamento do projeto, constantemente validando escopo e cronograma. Na atividade de desenvolver um plano do projeto, o gerente de projetos e os demais membros da equipe deverão construir uma Estrutura Analítica do Projeto (EAP), para validação de escopo e predecessores; realizar um breve levantamento de riscos do projeto, classificando-os com nível de criticidade e ação a ser tomada caso ocorra; elaborar uma lista de macro atividades que deverão ser realizadas para cumprimento do projeto; além de realizar uma breve levantamento de custos que a equipe poderá ter durante a execução do projeto, como gasto em reuniões, entregas, recursos físicos, etc.
+Após a elaboração do esboço de como será executado o projeto e construído o escopo do projeto,a equipe, supervisionada pelo Gerente de Projetos, construirá o documento de visão capturando restrições de design e requisitos de alto nível para que o cliente possa compreender o sistema que será desenvolvido e validar a execução deste. Validado todo o plano do projeto, o escopo é dividido em _user stories_, ou histórias de usuário, estas serão priorizadas e identificado o caminho crítico do projeto, e a partir destes insumos, será criado o cronograma do projeto com todas as atividades, prazos, datas de conclusão, responsáveis e atividades predecessoras, de forma a facilitar o monitoramento e controle de recursos.
+
 
 * Desenvolvimento do Projeto
 ![Desenvolvimento do Projeto](to-be/3subProcesso.jpg)
