@@ -563,9 +563,11 @@ Quarta fase do modelo IDEAL na qual é executado o plano para a conquista do obj
 
 * Macro processo
 ![Macro Processo](to-be/macroProcesso.jpg)
+As etapas de Macro processo foram continuadas mediante a realidade da empresa. Foram definidos 4 pilares básicos do ciclo de vida do projeto na empresa, que consiste na escolha da equipe, no planejamento de todo o projeto, o desenvolvimento técnico e a entrega do projeto, podendo ser uma entrega parcial (por _sprints_) ou a entrega final do projeto.
 
 * Definição da equipe
 ![Definição da equipe](to-be/1subProcesso.jpg)
+Antes da escolha da equipe de um projeto, é realizado o estudo dos requisitos técnicos necessários para aquele projeto, seja uma linguagem de programação específica, seja disponibilidade de horário de trabalho, entre outros. Após a análise de contexto e estabelecida as competências necessárias para execução do projeto, é verificada a disponibilidade de membros que atendam os requisitos do projeto, nesta verificação pode ser solicitado remanejamento de membros, e até um novo processo seletivo para contratação de pessoas que atendam as competências mapeadas para o projeto. Com a lista de membros escalados para o projeto na mão, esta equipe será submetida a uma avaliação de capacitação. Caso a equipe, pelo menos em sua maioria, não esteja capacitada tecnicamente para o projeto, por exemplo, não domina a linguagem de programação que será utilizada; a empresa em conjunto com o Gerente de Projetos irá preparar atividades de capacitação desta equipe.
 
 * Planejamento do Projeto
 ![Planejamento do Projeto](to-be/2subProcesso.jpg)
