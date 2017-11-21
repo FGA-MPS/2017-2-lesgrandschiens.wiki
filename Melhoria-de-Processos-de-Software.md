@@ -335,6 +335,11 @@ Ferramentas:
 1. **GitLab CI/CD**: Serviço oferecido pelo GitLab para automatização da integração contínua e disponibilização contínua. Esse serviço será integrado com o Rancher para criar um fluxo contínuo de atualizações através da lógica do Git Flow;
 1. **Rancher**: Infraestrutura com ótima experiência de usuário para gerenciamento de _containers_ Docker em larga escala. Fornece uma API que será usada pelo Gitlab CD para atualizar os _containers_ assim que as respectivas _branches_ de homologação e desenvolvimento forem atualizadas;
 
+O fluxo da proposta de solução pode ser visto abaixo:
+
+![Processo de GCS](GCS-1.0.png)
+[Para ver a imagem maior clique aqui](GCS-1.0.png)
+
 O fluxo de desenvolvimento se inicia com a criação de um novo projeto no GitLab. Esse projeto deve conter três _branches_ principais, a `master` para as versões de homologação, a `develop` para as versões de desenvolvimento e a `stable` para as _releases_ estáveis.
 
 Para cada nova funcionalidade, o desenvolvedor deverá assinar uma _issue_ que será a descrição da história de usuário a ser feita e em seguida criar uma nova _branch_. Esta deverá seguir o padrão de nome `issue_<numero-da-issue>_<breve-nome>`.
